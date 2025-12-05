@@ -1,0 +1,33 @@
+Run the program
+
+If you are using Python, run iosbot.py with Python 3.
+
+If you have the .exe, simply double-click it.
+
+Enter the folder path
+
+When prompted, type the full path of the folder you want to scan.
+
+Example: C:\Users\YourName\Documents\TestFolder
+
+Scanner checks files
+
+The program will go through all files in the folder and subfolders.
+
+It computes an MD5 hash for each file and compares it to test malware signatures.
+
+View the results
+
+✔️ [CLEAN] <file path> → File appears safe.
+
+⚠️ [SUSPICIOUS] <file path> → File matches a test signature.
+
+No changes are made
+
+The scanner does not delete, move, or modify any files.
+
+It is completely safe and read-only.
+
+Optional
+
+You can experiment by adding files or custom hashes to learn how malware scanning works.
